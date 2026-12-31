@@ -1,0 +1,6 @@
+include index.html CITATION.cff CHANGELOG.md NOTICE.md LICENSE
+recursive-include examples *.json
+recursive-include docs *.md
+recursive-include tests *.py *.cjs
+recursive-include research *.py *.cpp *.txt *.json
+global-exclude *.py[cod]

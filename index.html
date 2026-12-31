@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="SUSAN Panjugula">
+<title>CRYSTALFORM · When two signals coincide</title>
+<style>
+:root{--ink:#112137;--accent:#194db4;--line:#cfd6db;--dim:#506077;--milk:#f7f8f6;--a:#6ecbff;--b:#ffacba;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--milk);color:var(--ink);font:16px/1.48 system-ui,sans-serif}main,header,footer{width:min(1160px,92%);margin:auto}header,footer,.pair,nav,.legend,.tools{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header,footer{padding:19px 0;border-bottom:1px solid var(--line)}header strong{letter-spacing:.13em;font-size:16px;display:flex;align-items:center;gap:10px}nav{gap:24px}nav a,footer a{color:var(--dim);font-size:14px;text-decoration:none}nav a:hover,footer a:hover{color:var(--accent);text-decoration:underline}small,.over,output,th{font:600 12px/1.5 var(--mono);letter-spacing:.045em}small,.over,th{text-transform:uppercase}.over{color:var(--accent)}h1,h2{font:normal clamp(38px,5.35vw,76px)/1.05 Georgia,serif;letter-spacing:-.045em;margin:14px 0}h2{font-size:clamp(30px,3.5vw,45px)}p{margin:8px 0;color:var(--dim)}.intro{font-size:clamp(17px,1.6vw,20px);max-width:760px;margin-bottom:27px}.hero{padding-top:36px}.lab{background:#fff;display:grid;grid-template-columns:minmax(0,1.85fr) minmax(306px,1fr);border-radius:16px;overflow:hidden;box-shadow:0 5px 30px #1a30540a;border:1px solid #dae0e5}.plot{background:#101e32;color:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:23px 25px;gap:14px;min-width:0}.plot small{color:#bccee8}.plot svg{display:block;width:100%;overflow:visible}.legend{justify-content:flex-start;font-size:13px;gap:24px}.legend span:before{content:'';display:inline-block;width:23px;border-top:3px solid var(--a);margin:0 7px 4px 0}.legend span+span:before{border-top:3px dashed var(--b)}.status{border-top:1px solid #ffffff35;padding-top:16px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}.status strong{font-size:22px;letter-spacing:-.02em;color:var(--a)}.status span{font-size:14px;color:#d0dded}button{cursor:pointer;border:1px solid #c5cdd9;background:white;color:var(--ink);font:600 14px system-ui,sans-serif;border-radius:7px;padding:10px 15px}button:hover{background:#edf3ff}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #639fff;outline-offset:3px}button:disabled{cursor:default;color:#8490a2;background:#eef0f4}.switch{display:flex;border:1px solid #53667d;border-radius:7px;overflow:hidden}.switch button{color:white;background:none;border:0;border-radius:0;padding:8px 13px}.switch button[aria-pressed=true]{background:#ecf3ff;color:#101e32}.switch button:focus-visible{outline-offset:-3px}.controls{padding:25px 26px}.controls h3{font-size:18px;margin:0 0 20px}label{font-size:14px;font-weight:600}output{font-size:15px;color:var(--accent)}input[type=range]{width:100%;margin:10px 0;accent-color:var(--accent);cursor:pointer}.ends{color:var(--dim);font:12px var(--mono);margin-top:-6px}.control{margin-bottom:22px}.note{font-size:13px;line-height:1.55}.tools{justify-content:flex-start;margin-top:18px;gap:8px}.action:not(:disabled){color:white;background:var(--accent);border-color:var(--accent)}.action:hover:not(:disabled){background:#123d92}.recipes{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin:25px 0}.recipe{border-left:3px solid #227bcc;padding-left:17px}.recipe+div{border-color:#be4966}.recipe p{font-variant-numeric:tabular-nums;font-size:15px}details{border-top:1px solid var(--line);padding:17px 0}summary{font-size:16px;cursor:pointer;font-weight:600}details p{max-width:830px}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;text-align:left;margin:15px 0;font:14px var(--mono)}td,th{padding:10px;border-bottom:1px solid var(--line)}th{color:var(--dim)}.experiment{padding:44px 0 36px;margin-top:25px;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6%}.reading{border:1px solid var(--line);padding:22px;border-radius:12px;background:#fff}.reading strong{display:block;font:normal 38px/1.15 Georgia,serif;margin:12px 0}.reading button{padding:8px 10px;font-size:13px}.reading button[aria-pressed=true]{background:#163c81;color:white}tr.active{background:#e6eeff}footer{border-top:1px solid var(--line);border-bottom:none;margin-top:30px;color:var(--dim);font-size:13px}code{overflow-wrap:anywhere}.plot .note{color:#bdcfe6}
+@media(max-width:850px){.lab,.experiment{grid-template-columns:minmax(0,1fr)}.experiment{gap:20px}.plot,.controls{padding:20px}nav{gap:15px}.hero{padding-top:26px}.recipes{gap:15px}.legend{gap:15px}.plot svg{margin:5px 0}}
+@media(max-width:540px){.recipes{grid-template-columns:1fr}.plot{padding:17px 13px}.plot small{font-size:10px}.switch button{padding:8px}.controls{padding:20px 17px}.status{gap:4px}.status strong{font-size:19px}.legend{font-size:12px}.legend span:before{width:15px}header{gap:10px}nav{width:100%;justify-content:flex-start}th,td{font-size:11px;padding:8px 4px}.reading{padding:15px}.hero h1{font-size:42px}}
+</style></head><body>
+<header><strong><svg width="33" height="33" viewBox="0 0 36 36" aria-hidden="true"><g fill="none" stroke="#194db4" stroke-width="1.7"><path d="M18 2 33 10 33 26 18 34 3 26 3 10Z M3 10 18 18 33 10 M18 18V34 M18 2V18"/><path d="M3 26 18 2 33 26Z" opacity=".55"/></g></svg>CRYSTALFORM</strong><nav><a href="#experiment">Signal explorer</a><a href="#count">Reading limits</a><a href="#check">Verification</a></nav></header>
+<main>
+<section class="hero" id="experiment"><div class="over">Signal identification &nbsp; / &nbsp; v0.1.0</div>
+<h1>Two recipes. One signal.</h1>
+<p class="intro">Can a signal made with 50% pattern A look exactly like pure B? Move the first slider to change the recipe. Move the second to break the match.</p>
+<div class="lab">
+<div class="plot">
+<div class="pair"><small>Normalised intensity</small><div class="switch"><button id="blur" aria-pressed="true">Gaussian</button><button id="sticks" aria-pressed="false">Lines</button></div></div>
+<div class="legend"><span>Mixture</span><span>Pure B rival</span></div>
+<svg id="graph" viewBox="0 0 660 292" role="img" aria-label="Signal comparison"></svg>
+<div class="status" role="status"><strong id="verdict"></strong><span id="detail"></span></div>
+</div>
+<div class="controls">
+<h3>Change the experiment</h3>
+<div class="control"><div class="pair"><label for="share">Pattern A in mixture</label><output id="shareOut" for="share"></output></div><input id="share" type="range" min="1" max="50" value="50"><div class="pair ends"><span>1%</span><span>50%</span></div></div>
+<div class="control"><div class="pair"><label for="shift">Rival’s second shift</label><output id="shiftOut" for="shift"></output></div><input id="shift" type="range" min="150" max="210" value="200"><div class="pair ends"><span>1.50</span><span>2.10</span></div></div>
+<div class="control" id="widthControl"><div class="pair"><label for="width">Common blur σ</label><output id="widthOut" for="width"></output></div><input id="width" type="range" min="12" max="65" value="25"><div class="pair ends"><span>0.12</span><span>0.65</span></div></div>
+<div class="tools"><button id="reset">Reset</button><button class="action" id="export">Save witness ↓</button></div>
+<p class="note" id="saveNote"></p>
+</div></div>
+<div class="recipes"><div class="recipe"><b>Recipe 1 · A and B</b><p id="left"></p></div><div class="recipe"><b>Recipe 2 · B only</b><p id="right"></p></div></div>
+<details id="proof"><summary>Check the exact line weights</summary><div class="scroll"><table><thead><tr><th>Position</th><th>Mixture</th><th>Rival</th><th>Difference</th></tr></thead><tbody id="weights"></tbody></table></div>
+<p>A places half its weight at each of 0 and 3. B places half at each of 0 and 1. A shift moves both lines together. With the rival’s second shift set to 2, both recipes put (1 − p)/2 at positions 0 and 1, and p/2 at positions 2 and 3. Here p is the A share as a fraction.</p>
+<p>The verdict compares exact integer weights before blur. A common linear measurement preserves equality. Moving one shift compares two specific recipes. Finding a difference there leaves other possible rivals open.</p></details>
+<details><summary>Why the curves can be misleading</summary><p>Blur spreads each line into a Gaussian of equal area. Close curves can appear to coincide on a screen. The vertical units in Gaussian view are density per position unit, while Lines shows mass per line. The view is cropped, and the raw line comparison remains exact. The shifts here are in lattice units, with A allowed from 0 to 0.1 and B from 0 to 2.1.</p></details>
+</section>
+<section class="experiment" id="count"><div><div class="over">Separate experiment &nbsp; / &nbsp; M10</div><h2>How many readings are enough?</h2><p>In a different model, a well-placed set of ideal measurements can distinguish a mixture from either pure pattern. Choose the smallest allowed share of each component.</p><p class="note">A has equal lines at s and s + 2, with s from 0 to 1. B has equal lines at t − 1 and t − 0.5, with t from 0 to 0.1. Both shifts may follow arbitrary distributions. Assume unit total mass, standard Gaussian blur, no background and exact integrals over disjoint, arbitrarily narrow positive-width bins in [−2, −1].</p></div>
+<div class="reading"><small>Ideal bin count</small><strong id="countResult" aria-live="polite"></strong><div class="tools" id="options"><button>500 ppt</button><button>10 ppt</button><button>0.5 ppt</button><button>25 ppq</button><button>10 ppq</button></div>
+<table><thead><tr><th>Bins</th><th>Boundary ≈</th><th>Edge</th></tr></thead><tbody id="limits"></tbody></table>
+<p class="note">The share must strictly exceed the boundary. Only counts 13–16 are checked here. The edge describes a limiting placement. ppt and ppq are parts per trillion and quadrillion. Perfect readings give no practical noise guarantee.</p></div></section>
+<details id="check"><summary>Verify a witness with Python</summary><p>Restore the matching shift, save the JSON file and put it in the unpacked release folder. Run <code>python -m crystalform verify crystalform-witness.json</code> there. The checker reconstructs both line patterns with rational arithmetic and checks recipe totals, shifts and equality.</p><p>The package also searches small, user-supplied lattice models. Run <code>python -m crystalform analyze examples/masking.json</code> for the first example.</p></details>
+<details><summary>Scope and credits</summary><p>CRYSTALFORM · M10. Copyright (c) 2026, SUSAN Panjugula. BSD-3-Clause; see LICENSE in the release source tree. AI-assisted mathematical research with internal computational checks. These examples concern normalised signal weights. They do not identify materials, estimate chemical mass fractions or model photon-counting statistics. No external scientific review or claim of historical priority is implied.</p></details>
+</main><footer><span>CRYSTALFORM &nbsp; · &nbsp; 0.1.0 &nbsp; · &nbsp; Offline edition · SUSAN Panjugula</span><a href="#experiment">Back to experiment ↑</a></footer>
+<script>
+'use strict';
+const by=id=>document.getElementById(id);
+let mode='blur';
+const spec={A:{lines:[[0,'1/2'],[3,'1/2']],shifts:[0,'1/10']},B:{lines:[[0,'1/2'],[1,'1/2']],shifts:[0,'21/10']}};
+function calculate(p,s){
+ const mix=[['A',0,p],['B',100,p],['B',0,100-2*p]].filter(t=>t[2]);
+ const rival=[['B',0,100-p],['B',s,p]];
+ function expand(recipe){
+  const acc=new Map();
+  for(const [letter,shift,w] of recipe) for(const [x] of spec[letter].lines){
+   const z=100*x+shift;acc.set(z,(acc.get(z)||0)+w)
+  }
+  return acc
+ }
+ const a=expand(mix), b=expand(rival), xs=[...new Set([...a.keys(),...b.keys()])].sort((x,y)=>x-y);
+ const rows=xs.map(x=>[x,a.get(x)||0,b.get(x)||0]);
+ const eq=rows.every(v=>v[1]===v[2]);
+ const pack=c=>c.map(([k,t,w])=>[k,t+'/100',w+'/100']);
+ return {rows,eq,witness:eq?{format:'crystalform-witness-1',model:spec,hidden:'A',share:p+'/100',mixture:pack(mix),rival:pack(rival)}:null}
+}
+function plot(rows,sigma,lines,compact){
+ const W=compact?400:660,H=compact?260:292,m=40,b=H-41,top=14;
+ const X=x=>m+(W-m-12)*(x+1)/5;
+ const curves=[1,2].map(k=>Array.from({length:501},(_,i)=>{
+  const x=i/100-1;
+  return rows.reduce((t,v)=>t+v[k]/200*Math.exp(-.5*((x-v[0]/100)/sigma)**2)/(sigma*Math.sqrt(2*Math.PI)),0)
+ }));
+ const ymax=lines ? .5 : Math.ceil(10*Math.max(...curves[0],...curves[1]))/10;
+ const Y=y=>b-y*(b-top)/ymax;
+ let html='';
+ for(let i=0;i<=5;i++){
+  const v=ymax*i/5,y=Y(v);
+  html+='<path stroke="#334964" d="M'+m+' '+y+'H'+(W-12)+'"/><text fill="#b9cce3" font-size="12" x="33" text-anchor="end" y="'+(y+4)+'">'+v.toFixed(2)+'</text>'
+ }
+ for(let x=-1;x<=4;x++)html+='<text fill="#c0d3eb" font-size="13" text-anchor="middle" x="'+X(x)+'" y="'+(b+19)+'">'+x+'</text>';
+ html+='<text x="'+(W/2)+'" text-anchor="middle" fill="#c0d3eb" font-size="12" y="'+(H-2)+'">Line position</text>';
+ for(let k=0;k<2;k++){
+  const d=lines?rows.filter(v=>v[k+1]).map(v=>'M'+X(v[0]/100)+' '+b+'V'+Y(v[k+1]/200)).join(''):curves[k].map((v,i)=>(i?'L':'M')+X(i/100-1).toFixed(2)+' '+Y(v).toFixed(2)).join('');
+  html+='<path fill="none" stroke="'+(k?'#ffacba':'#6ecbff')+'" stroke-width="'+(k?2.8:4.3)+'" stroke-linejoin="round" '+(k?'stroke-dasharray="7 5"':'')+' d="'+d+'"/>'
+ }
+ by('graph').setAttribute('viewBox','0 0 '+W+' '+H);by('graph').innerHTML=html
+}
+function render(){
+ const p=+by('share').value,s=+by('shift').value,sigma=+by('width').value/100;
+ const {rows,eq}=calculate(p,s);
+ const text=(id,value)=>by(id).textContent=value;
+ text('shareOut',p+'%');text('shiftOut',(s/100).toFixed(2));text('widthOut',sigma.toFixed(2));
+ text('left',p+'% A at 0, '+p+'% B at 1'+(p<50?', '+(100-2*p)+'% B at 0.':'.'));
+ text('right',(100-p)+'% B at 0, '+p+'% B at '+(s/100).toFixed(2)+'.');
+ text('verdict',eq?'Exact match':'Different lines');
+ text('detail',eq?'Every line weight agrees before blur.':'These two recipes differ before blur.');
+ by('graph').setAttribute('aria-label',by('verdict').textContent+'. '+by('left').textContent+' Compared with '+by('right').textContent);
+ by('export').disabled=!eq;
+ text('saveNote',eq?'Save the two exact recipes as a JSON file.':'Set the second shift to 2.00 to save a match.');
+ by('weights').innerHTML=rows.map(([x,a,b])=>'<tr><td>'+(x/100).toFixed(2)+'</td><td>'+a+'/200</td><td>'+b+'/200</td><td>'+(a-b)+'/200</td></tr>').join('');
+ by('widthControl').hidden=mode==='sticks';
+ for(const k of ['blur','sticks'])by(k).setAttribute('aria-pressed',String(mode===k));
+ plot(rows,sigma,mode==='sticks',by('graph').clientWidth<480)
+}
+const cases=[500000,10000,500,25,10];
+const bounds=[1.8997008987170494e-10,9.413798127687808e-12,4.13111188649653e-13,2.4006090135216335e-14];
+function choose(i){
+ const k=bounds.findIndex(x=>cases[i]*1e-15>x);
+ by('countResult').textContent=k<0?'At least 17 bins':k===0?'At most 13 bins':(k+13)+' bins';
+ [...by('options').children].forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+ by('limits').innerHTML=bounds.map((x,j)=>'<tr class="'+(k===j?'active':'')+'"><td>'+(j+13)+'</td><td>'+x.toExponential(5)+'</td><td>'+(j?'Right':'Left')+'</td></tr>').join('')
+}
+for(const k of ['share','shift','width'])by(k).oninput=render;
+for(const k of ['blur','sticks'])by(k).onclick=()=>{mode=k;render()};
+by('reset').onclick=()=>{by('share').value=50;by('shift').value=200;by('width').value=25;mode='blur';render()};
+by('export').onclick=()=>{
+ const w=calculate(+by('share').value,+by('shift').value).witness;if(!w)return;
+ const url=URL.createObjectURL(new Blob([JSON.stringify(w,null,2)],{type:'application/json'}));
+ const link=document.createElement('a');link.href=url;link.download='crystalform-witness.json';document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),3000)
+};
+[...by('options').children].forEach((b,i)=>b.onclick=()=>choose(i));
+window.addEventListener('resize',render);
+choose(1);render();
+</script></body></html>

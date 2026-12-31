@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the exact software version and state which model you used."
+type: software
+title: "CRYSTALFORM: Exact ambiguity for translated line patterns"
+version: "0.1.0"
+license: BSD-3-Clause
+repository-code: https://github.com/sushan5140/CRYSTALFORM
+authors:
+  - given-names: SUSAN
+    family-names: Panjugula
+abstract: "Small exact rational models for comparing translated line patterns, with positive witnesses, an offline explorer and a separate ideal Gaussian doublet calculation."
+keywords:
+  - identifiability
+  - inverse problems
+  - signal processing
+  - exact arithmetic
