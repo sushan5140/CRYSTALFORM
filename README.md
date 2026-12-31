@@ -2,9 +2,9 @@
 
 SUSAN Panjugula · v0.1.0 · [BSD-3-Clause](LICENSE)
 
-[![Release](https://img.shields.io/badge/release-v0.1.0-1769aa)](https://github.com/sushan5140/CRYSTALFORM/releases/tag/v0.1.0) [![CI](https://github.com/sushan5140/CRYSTALFORM/actions/workflows/tests.yml/badge.svg)](https://github.com/sushan5140/CRYSTALFORM/actions/runs/52985485954) [![BSD-3-Clause](https://img.shields.io/badge/license-BSD--3--Clause-5b6770)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25838468.svg)](https://doi.org/10.5281/zenodo.25838468)
+[![Release](https://img.shields.io/badge/release-v0.1.0-1769aa)](https://github.com/sushan5140/CRYSTALFORM/releases/tag/v0.1.0) [![CI](https://github.com/sushan5140/CRYSTALFORM/actions/workflows/tests.yml/badge.svg)](https://github.com/sushan5140/CRYSTALFORM/actions/runs/52985485954) [![BSD-3-Clause](https://img.shields.io/badge/license-BSD--3--Clause-5b6770)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25838468.svg)](https://doi.org/10.5281/zenodo.25838468) [![PyPI](https://img.shields.io/pypi/v/crystalform-spectra)](https://pypi.org/project/crystalform-spectra/0.1.0/)
 
-**[Try the interactive Explorer](https://crystalform-explorer.vercel.app) · [Download v0.1.0](https://github.com/sushan5140/CRYSTALFORM/releases/tag/v0.1.0) · [Cite this version](https://doi.org/10.5281/zenodo.25838468)**
+**[Try the interactive Explorer](https://crystalform-explorer.vercel.app) · [Download v0.1.0](https://github.com/sushan5140/CRYSTALFORM/releases/tag/v0.1.0) · [Install from PyPI](https://pypi.org/project/crystalform-spectra/0.1.0/) · [Cite this version](https://doi.org/10.5281/zenodo.25838468)**
 
 **Can a signal with 50% pattern A be indistinguishable from pure B?** Yes. At four positions, each recipe produces exactly one quarter of the signal. The two explanations agree before any blur is applied.
 
@@ -24,12 +24,14 @@ python -m crystalform readings 1e-11
 
 The first check returns four weights of 1/4. The quarter-share case returns 3/8, 3/8, 1/8 and 1/8 at positions 0 through 3. The third model has six lines of 1/6. The last command uses a **different experiment** and returns 14 ideal bins. The witness option creates a new file and will refuse to overwrite an existing one.
 
-For installation without cloning, install the versioned wheel directly from GitHub. No package index is required.
+Install the published version from PyPI (Python 3.10 or later):
 
 ```sh
-python -m pip install --no-deps https://github.com/sushan5140/CRYSTALFORM/releases/download/v0.1.0/crystalform_spectra-0.1.0-py3-none-any.whl
+python -m pip install crystalform-spectra==0.1.0
 crystalform readings 5e-13
 ```
+
+For offline installation, download the versioned wheel from the [GitHub release](https://github.com/sushan5140/CRYSTALFORM/releases/tag/v0.1.0) and run `python -m pip install --no-index crystalform_spectra-0.1.0-py3-none-any.whl`.
 
 ## Supply two patterns
 
