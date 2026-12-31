@@ -3,6 +3,9 @@ message: "Please cite the exact software version and state which model you used.
 type: software
 title: "CRYSTALFORM: Exact ambiguity for translated line patterns"
 version: "0.1.0"
+date-released: 2026-12-31
+doi: 10.5281/zenodo.25838468
+url: https://crystalform-explorer.vercel.app
 license: BSD-3-Clause
 repository-code: https://github.com/sushan5140/CRYSTALFORM
 authors:
